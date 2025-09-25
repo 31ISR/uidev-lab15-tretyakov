@@ -36,6 +36,7 @@ function handleButton(button) {
         }
     }
 }
+// Vsem priet//
 buttons.forEach(button => {
     button.addEventListener('click', handleButton)
 })
